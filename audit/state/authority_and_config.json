@@ -1,0 +1,39 @@
+{
+  "chain": "Ethereum mainnet (chainId 1)",
+  "snapshot_context": "read 2026-08-20 via Etherscan V2 API (module=proxy eth_call / eth_getStorageAt / logs)",
+  "target": {
+    "GPv2VaultRelayer": "0xC92E8bdf79f0507f65a392b0ab4667716BFE0110",
+    "GPv2Settlement":   "0x9008D19f58AAbD9eD0D60971565AA8510560ab41"
+  },
+  "settlement_immutables": {
+    "authenticator": "0x2c4c28ddbdac9c5e7055b4c863b72ea0149d8afe",
+    "vault":         "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
+    "vaultRelayer":  "0xC92E8bdf79f0507f65a392b0ab4667716BFE0110",
+    "domainSeparator_onchain": "0xc078f884a2676e1345748b1feace7b0abee5d00ecadb6e574dcdd109a63e8943",
+    "domainSeparator_recomputed_matches": true,
+    "eip1967_impl_slot": "0x0 (empty => settlement is NOT a proxy; non-upgradeable)"
+  },
+  "relayer_facts": {
+    "creator_is_settlement": true,
+    "evidence": "getcontractcreation shows contractFactory = 0x9008d19f...ab41 (the settlement); relayer created by settlement constructor via `new GPv2VaultRelayer`",
+    "eth_balance": 0,
+    "flagship_token_balances": "0 WETH/USDC/USDT/DAI/WBTC/COW (pure pass-through)"
+  },
+  "authenticator": {
+    "shell": {"address": "0x2c4c28ddbdac9c5e7055b4c863b72ea0149d8afe", "type": "EIP173Proxy (verified)"},
+    "implementation": {"address": "0x9e7ae8bdba9aa346739792d219a808884996db67", "type": "GPv2AllowListAuthentication (verified)"},
+    "proxy_owner_admin_slot": {"address": "0xca771eda0c70aa7d053ab1b25004559b918fe662", "type": "GnosisSafeProxy -> Safe v1.3.0 mastercopy 0xd9db270c..."},
+    "manager": {"address": "0xa03be496e67ec29bc62f01a428683d7f9c204930", "type": "GnosisSafeProxy -> Safe v1.3.0 mastercopy 0xd9db270c..."},
+    "solver_set_size_net_active_by_events": 81,
+    "solver_set_verification": "14/14 sampled event-active addresses confirmed isSolver()==true"
+  },
+  "vault": {
+    "address": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
+    "type": "Balancer V2 Vault (verified, Solidity 0.7.1)",
+    "sanity": {"WETH()": "0xC02aaa39b223FE8D0A0e5C4F27eAD9083C756Cc2", "getAuthorizer()": "0x6048a8c631fb7e77eca533cf9c29784e482391e7"}
+  },
+  "settlement_funds_at_rest_snapshot": {
+    "note": "only protocol-owned accumulated fees rest here; system is non-custodial",
+    "WETH": 0.9575, "USDC": 317.2342, "USDT": 1765.7868, "DAI": 1608.1835, "WBTC": 0.0126, "COW": 2262.0528
+  }
+}

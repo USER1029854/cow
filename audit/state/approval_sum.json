@@ -1,0 +1,44 @@
+{
+ "WETH": {
+  "sampled": 150,
+  "live_approval_nonzero": 99,
+  "atrisk_nonzero": 3,
+  "atrisk_raw": "523186657932341293",
+  "atrisk_human": 0.5231866579323413
+ },
+ "USDC": {
+  "sampled": 150,
+  "live_approval_nonzero": 67,
+  "atrisk_nonzero": 23,
+  "atrisk_raw": "1343363399119",
+  "atrisk_human": 1343363.399119
+ },
+ "USDT": {
+  "sampled": 150,
+  "live_approval_nonzero": 75,
+  "atrisk_nonzero": 19,
+  "atrisk_raw": "41936621671",
+  "atrisk_human": 41936.621671
+ },
+ "DAI": {
+  "sampled": 150,
+  "live_approval_nonzero": 120,
+  "atrisk_nonzero": 25,
+  "atrisk_raw": "1016899337691611530011909",
+  "atrisk_human": 1016899.3376916115
+ },
+ "WBTC": {
+  "sampled": 150,
+  "live_approval_nonzero": 112,
+  "atrisk_nonzero": 4,
+  "atrisk_raw": "22002841195",
+  "atrisk_human": 220.02841195
+ },
+ "COW": {
+  "sampled": 150,
+  "live_approval_nonzero": 121,
+  "atrisk_nonzero": 26,
+  "atrisk_raw": "3260194312986619649104163",
+  "atrisk_human": 3260194.31298662
+ }
+}
